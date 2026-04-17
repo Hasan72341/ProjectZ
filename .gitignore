@@ -1,0 +1,9 @@
+# ROS build files
+catkin_ws/build/
+catkin_ws/devel/
+catkin_ws/install/
+
+# General
+*.o
+*.so
+*.zip
