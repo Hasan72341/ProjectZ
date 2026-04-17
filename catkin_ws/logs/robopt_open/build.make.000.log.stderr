@@ -1,0 +1,45 @@
+In file included from [01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:[m[K In constructor ‘[01m[Krobopt::imu::PreintegrationBase::PreintegrationBase(const Vector3d&, const Vector3d&, const Vector3d&, const Vector3d&, double, double, double, double, double)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:199:25:[m[K [01;35m[Kwarning: [m[K‘[01m[Krobopt::imu::PreintegrationBase::init_omega_[m[K’ will be initialized after [[01;35m[K-Wreorder[m[K]
+  199 |   const Eigen::Vector3d [01;35m[Kinit_omega_[m[K;
+      |                         [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:194:19:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KEigen::Vector3d robopt::imu::PreintegrationBase::acc_0_[m[K’ [[01;35m[K-Wreorder[m[K]
+  194 |   Eigen::Vector3d [01;35m[Kacc_0_[m[K, gyr_0_;
+      |                   [01;35m[K^~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:45:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K-Wreorder[m[K]
+   45 | [01;35m[KPreintegrationBase[m[K::PreintegrationBase(
+      | [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:224:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Krobopt::imu::PreintegrationBase::gyr_nc_[m[K’ will be initialized after [[01;35m[K-Wreorder[m[K]
+  224 |   const double [01;35m[Kgyr_nc_[m[K, gyr_bc_;
+      |                [01;35m[K^~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:223:25:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kconst double robopt::imu::PreintegrationBase::acc_bc_[m[K’ [[01;35m[K-Wreorder[m[K]
+  223 |   const double acc_nc_, [01;35m[Kacc_bc_[m[K;
+      |                         [01;35m[K^~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:45:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K-Wreorder[m[K]
+   45 | [01;35m[KPreintegrationBase[m[K::PreintegrationBase(
+      | [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:228:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Krobopt::imu::PreintegrationBase::g_mag_[m[K’ will be initialized after [[01;35m[K-Wreorder[m[K]
+  228 |   const double [01;35m[Kg_mag_[m[K;
+      |                [01;35m[K^~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:227:25:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kconst Vector3d robopt::imu::PreintegrationBase::g_[m[K’ [[01;35m[K-Wreorder[m[K]
+  227 |   const Eigen::Vector3d [01;35m[Kg_[m[K;
+      |                         [01;35m[K^~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:45:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K-Wreorder[m[K]
+   45 | [01;35m[KPreintegrationBase[m[K::PreintegrationBase(
+      | [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:227:25:[m[K [01;35m[Kwarning: [m[K‘[01m[Krobopt::imu::PreintegrationBase::g_[m[K’ will be initialized after [[01;35m[K-Wreorder[m[K]
+  227 |   const Eigen::Vector3d [01;35m[Kg_[m[K;
+      |                         [01;35m[K^~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/imu-error/preintegration-base.h:217:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kdouble robopt::imu::PreintegrationBase::sum_dt_[m[K’ [[01;35m[K-Wreorder[m[K]
+  217 |   double [01;35m[Ksum_dt_[m[K;
+      |          [01;35m[K^~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:45:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K-Wreorder[m[K]
+   45 | [01;35m[KPreintegrationBase[m[K::PreintegrationBase(
+      | [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:[m[K In member function ‘[01m[Kvoid robopt::imu::PreintegrationBase::getDelta(const Vector3d&, const Quaterniond&, const Vector3d&, const Vector3d&, const Vector3d&, Eigen::Vector3d*, Eigen::Quaterniond*, Eigen::Vector3d*)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/src/imu-error/preintegration-base.cpp:159:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kp_W_S1[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+  159 | void PreintegrationBase::getDelta([01;35m[Kconst Eigen::Vector3d& p_W_S1[m[K,
+      |                                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K

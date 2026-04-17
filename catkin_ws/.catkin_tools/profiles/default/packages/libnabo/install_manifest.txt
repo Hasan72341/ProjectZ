@@ -1,0 +1,10 @@
+/workspaces/ros/catkin_ws/devel/lib/libnabo.a
+/workspaces/ros/catkin_ws/devel/include/nabo/nabo.h
+/workspaces/ros/catkin_ws/devel/include/nabo/third_party/any.hpp
+/workspaces/ros/catkin_ws/devel/share/doc/libnabo/README.md
+/workspaces/ros/catkin_ws/devel/share/libnabo/package.xml
+/workspaces/ros/catkin_ws/devel/lib/libnabo.a
+/workspaces/ros/catkin_ws/devel/share/libnabo/cmake/libnabo-targets.cmake
+/workspaces/ros/catkin_ws/devel/share/libnabo/cmake/libnabo-targets-release.cmake
+/workspaces/ros/catkin_ws/devel/share/libnabo/cmake/libnaboConfig.cmake
+/workspaces/ros/catkin_ws/devel/share/libnabo/cmake/libnaboConfigVersion.cmake

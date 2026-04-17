@@ -1,0 +1,80 @@
+[35m[1mScanning dependencies of target aslam_cv_geometric_vision[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/aslam_cv_geometric_vision.dir/src/match-outlier-rejection-twopt.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_frames/include/aslam/frames/visual-frame.h:8[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/match-outlier-rejection-twopt.cc:6[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/SampleConsensusProblem.hpp:238[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac_problems/relative_pose/RotationOnlySacProblem.hpp:42[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/match-outlier-rejection-twopt.cc:11[m[K:
+/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp: In instantiation of ‘[01m[Kbool opengv::sac::SampleConsensusProblem<MODEL_T>::isSampleGood(const std::vector<int>&) const [with MODEL_T = Eigen::Matrix<double, 3, 3>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:109:8:[m[K   required from ‘[01m[Kvoid opengv::sac::SampleConsensusProblem<MODEL_T>::getSamples(int&, std::vector<int>&) [with MODEL_T = Eigen::Matrix<double, 3, 3>][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/Ransac.hpp:68:5:[m[K   required from ‘[01m[Kbool opengv::sac::Ransac<PROBLEM_T>::computeModel(int) [with PROBLEM_T = opengv::sac_problems::relative_pose::RotationOnlySacProblem][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/match-outlier-rejection-twopt.cc:82:32:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:54:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksample[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   54 |     [01;35m[Kconst std::vector<int> & sample[m[K) const
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp: In instantiation of ‘[01m[Kbool opengv::sac::SampleConsensusProblem<MODEL_T>::isSampleGood(const std::vector<int>&) const [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:109:8:[m[K   required from ‘[01m[Kvoid opengv::sac::SampleConsensusProblem<MODEL_T>::getSamples(int&, std::vector<int>&) [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/Ransac.hpp:68:5:[m[K   required from ‘[01m[Kbool opengv::sac::Ransac<PROBLEM_T>::computeModel(int) [with PROBLEM_T = opengv::sac_problems::relative_pose::TranslationOnlySacProblem][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/match-outlier-rejection-twopt.cc:91:35:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:54:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksample[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[ 66%] [32mBuilding CXX object CMakeFiles/aslam_cv_geometric_vision.dir/src/pnp-pose-estimator.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/pnp-pose-estimator.cc:3[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/pnp-pose-estimator.cc:[m[K In member function ‘[01m[Kbool aslam::geometric_vision::PnpPoseEstimator::absoluteMultiPoseRansac3DFeatures(const Matrix3Xd&, const std::vector<int>&, const Matrix3Xd&, double, int, double, aslam::NCamera::ConstPtr, aslam::Transformation*, std::vector<int>*, std::vector<double>*, int*) const[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/pnp-pose-estimator.cc:284:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmeasurement_camera_indices[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+  284 |     [01;35m[Kconst std::vector<int>& measurement_camera_indices[m[K,
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/SampleConsensusProblem.hpp:238[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac_problems/absolute_pose/AbsolutePoseSacProblem.hpp:42[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/pnp-pose-estimator.cc:10[m[K:
+/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp: In instantiation of ‘[01m[Kbool opengv::sac::SampleConsensusProblem<MODEL_T>::isSampleGood(const std::vector<int>&) const [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:109:8:[m[K   required from ‘[01m[Kvoid opengv::sac::SampleConsensusProblem<MODEL_T>::getSamples(int&, std::vector<int>&) [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/Ransac.hpp:68:5:[m[K   required from ‘[01m[Kbool opengv::sac::Ransac<PROBLEM_T>::computeModel(int) [with PROBLEM_T = opengv::sac_problems::absolute_pose::AbsolutePoseSacProblem][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_geometric_vision/src/pnp-pose-estimator.cc:167:45:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:54:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksample[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   54 |     [01;35m[Kconst std::vector<int> & sample[m[K) const
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[100%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libaslam_cv_geometric_vision.so[0m
+[100%] Built target aslam_cv_geometric_vision

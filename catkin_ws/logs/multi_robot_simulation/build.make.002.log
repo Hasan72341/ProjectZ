@@ -1,0 +1,160 @@
+[  0%] Built target nodelet_generate_messages_cpp
+[  0%] Built target dynamic_reconfigure_generate_messages_eus
+[  0%] Built target dynamic_reconfigure_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target mav_msgs_generate_messages_eus
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target tf_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target actionlib_generate_messages_py
+[  0%] Built target actionlib_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target trajectory_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target nodelet_topic_tools_gencfg
+[  0%] Built target mav_planning_msgs_generate_messages_eus
+[  0%] Built target dynamic_reconfigure_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target bond_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target comm_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target dynamic_reconfigure_generate_messages_cpp
+[  0%] Built target tf_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target actionlib_generate_messages_nodejs
+[  0%] Built target pcl_ros_gencfg
+[  0%] Built target std_srvs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target mav_msgs_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target trajectory_msgs_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_cpp
+[  0%] Built target dynamic_reconfigure_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target visualization_msgs_generate_messages_cpp
+[  0%] Built target tf_generate_messages_eus
+[  0%] Built target comm_msgs_generate_messages_cpp
+[  0%] Built target tf_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target mav_planning_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target mav_planning_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target topic_tools_generate_messages_py
+[  0%] Built target tf_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target nodelet_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target nodelet_generate_messages_nodejs
+[  0%] Built target nodelet_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_nodejs
+[  0%] Built target nodelet_generate_messages_py
+[  0%] Built target bond_generate_messages_eus
+[  0%] Built target bond_generate_messages_lisp
+[  0%] Built target bond_generate_messages_nodejs
+[  0%] Built target pcl_msgs_generate_messages_cpp
+[  0%] Built target bond_generate_messages_py
+[  0%] Built target dynamic_reconfigure_gencfg
+[  0%] Built target mav_msgs_generate_messages_py
+[  0%] Built target pcl_msgs_generate_messages_eus
+[  0%] Built target pcl_msgs_generate_messages_nodejs
+[  0%] Built target pcl_msgs_generate_messages_py
+[  0%] Built target comm_msgs_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_eus
+[  0%] Built target topic_tools_generate_messages_cpp
+[  0%] Built target visualization_msgs_generate_messages_py
+[  0%] Built target topic_tools_generate_messages_eus
+[  0%] Built target topic_tools_generate_messages_lisp
+[  0%] Built target topic_tools_generate_messages_nodejs
+[  0%] Built target trajectory_msgs_generate_messages_cpp
+[  0%] Built target mav_msgs_generate_messages_lisp
+[  0%] Built target trajectory_msgs_generate_messages_lisp
+[  0%] Built target trajectory_msgs_generate_messages_nodejs
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target visualization_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target mav_msgs_generate_messages_nodejs
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target comm_msgs_generate_messages_eus
+[  0%] Built target comm_msgs_generate_messages_nodejs
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target visualization_msgs_generate_messages_lisp
+[  0%] Built target visualization_msgs_generate_messages_nodejs
+[  0%] Built target mav_planning_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target pcl_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target mav_planning_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target pointcloud_transformator[0m
+[35m[1mScanning dependencies of target command_interceptor[0m
+[35m[1mScanning dependencies of target gps_initializer[0m
+[  3%] [32mBuilding CXX object CMakeFiles/gps_initializer.dir/src/gps_pose_graph_initializer.cpp.o[0m
+[  7%] [32mBuilding CXX object CMakeFiles/command_interceptor.dir/src/command_interceptor.cpp.o[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/pointcloud_transformator.dir/src/pointcloud_transformator.cpp.o[0m
+[35m[1mScanning dependencies of target pointcloud_filter[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/pointcloud_filter.dir/src/pointcloud_filter.cpp.o[0m
+[35m[1mScanning dependencies of target gps_interceptor_node[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/gps_interceptor_node.dir/src/gps_interceptor_node.cpp.o[0m
+[ 23%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/multi_robot_simulation/gps_interceptor_node[0m
+[ 23%] Built target gps_interceptor_node
+[35m[1mScanning dependencies of target odometry_transform_publisher[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/odometry_transform_publisher.dir/src/odometry_transform_publisher.cpp.o[0m
+[ 30%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libcommand_interceptor.so[0m
+[ 30%] Built target command_interceptor
+[35m[1mScanning dependencies of target vins_initializer[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/vins_initializer.dir/src/vins_initializer.cpp.o[0m
+[ 38%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libodometry_transform_publisher.so[0m
+[ 38%] Built target odometry_transform_publisher
+[35m[1mScanning dependencies of target command_interceptor_node[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/command_interceptor_node.dir/src/command_interceptor_node.cpp.o[0m
+[ 46%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libpointcloud_transformator.so[0m
+[ 50%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libpointcloud_filter.so[0m
+[ 50%] Built target pointcloud_filter
+[35m[1mScanning dependencies of target odometry_transform_publisher_node[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/odometry_transform_publisher_node.dir/src/odometry_transform_publisher_node.cpp.o[0m
+[ 53%] Built target pointcloud_transformator
+[35m[1mScanning dependencies of target pointcloud_filter_node[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/pointcloud_filter_node.dir/src/pointcloud_filter_node.cpp.o[0m
+[35m[1mScanning dependencies of target pointcloud_transformator_node[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/pointcloud_transformator_node.dir/src/pointcloud_transformator_node.cpp.o[0m
+[ 65%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libgps_initializer.so[0m
+[ 65%] Built target gps_initializer
+[35m[1mScanning dependencies of target gps_initializer_node[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/gps_initializer_node.dir/src/gps_pose_graph_initializer_node.cpp.o[0m
+[ 73%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/multi_robot_simulation/odometry_transform_publisher_node[0m
+[ 73%] Built target odometry_transform_publisher_node
+[ 76%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/multi_robot_simulation/command_interceptor_node[0m
+[ 76%] Built target command_interceptor_node
+[ 80%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/multi_robot_simulation/pointcloud_transformator_node[0m
+[ 84%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/multi_robot_simulation/gps_initializer_node[0m
+[ 84%] Built target pointcloud_transformator_node
+[ 84%] Built target gps_initializer_node
+[ 88%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/multi_robot_simulation/pointcloud_filter_node[0m
+[ 88%] Built target pointcloud_filter_node
+[ 92%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libvins_initializer.so[0m
+[ 92%] Built target vins_initializer
+[35m[1mScanning dependencies of target vins_initializer_node[0m
+[ 96%] [32mBuilding CXX object CMakeFiles/vins_initializer_node.dir/src/vins_initializer_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/multi_robot_simulation/vins_initializer_node[0m
+[100%] Built target vins_initializer_node

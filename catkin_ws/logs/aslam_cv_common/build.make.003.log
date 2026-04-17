@@ -1,0 +1,5 @@
+[  7%] [34m[1mRunning C++ protocol buffer compiler on proto/aslam/common/id.proto.[0m
+[libprotobuf WARNING google/protobuf/compiler/parser.cc:562] No syntax specified for the proto file: aslam/common/id.proto. Please use 'syntax = "proto2";' or 'syntax = "proto3";' to specify a syntax version. (Defaulted to proto2 syntax.)
+[ 14%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/compiled_proto/aslam/common/id.pb.cc.o[0m
+[ 21%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libaslam_cv_common.so[0m
+[100%] Built target aslam_cv_common

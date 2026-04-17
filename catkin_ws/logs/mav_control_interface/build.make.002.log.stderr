@@ -1,0 +1,7 @@
+[01m[K/workspaces/ros/catkin_ws/src/mav_control_rw/mav_control_interface/src/state_machine.cpp:20:10:[m[K [01;31m[Kfatal error: [m[Ktf_conversions/tf_eigen.h: No such file or directory
+   20 | #include [01;31m[K<tf_conversions/tf_eigen.h>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+make[2]: *** [CMakeFiles/mav_control_interface.dir/build.make:141: CMakeFiles/mav_control_interface.dir/src/state_machine.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:283: CMakeFiles/mav_control_interface.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

@@ -1,0 +1,34 @@
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target _comm_msgs_generate_messages_check_deps_fused_pcl
+[  0%] Built target _comm_msgs_generate_messages_check_deps_landmark
+[  0%] Built target _comm_msgs_generate_messages_check_deps_keyframe
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target _comm_msgs_generate_messages_check_deps_pose_update_list
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target _comm_msgs_generate_messages_check_deps_keypoint
+[  0%] Built target _comm_msgs_generate_messages_check_deps_landmark_list
+[  0%] Built target _comm_msgs_generate_messages_check_deps_pcl_transform
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target _comm_msgs_generate_messages_check_deps_pose_update
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_eus
+[ 38%] Built target comm_msgs_generate_messages_cpp
+[ 52%] Built target comm_msgs_generate_messages_lisp
+[ 57%] Built target comm_msgs_generate_messages_nodejs
+[ 78%] Built target comm_msgs_generate_messages_py
+[100%] Built target comm_msgs_generate_messages_eus
+[100%] Built target comm_msgs_generate_messages

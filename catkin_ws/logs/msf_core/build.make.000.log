@@ -1,0 +1,15 @@
+[35m[1mScanning dependencies of target similaritytransform[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/similaritytransform.dir/src/similaritytransform.cc.o[0m
+[35m[1mScanning dependencies of target msf_core_gencfg[0m
+[ 28%] [34m[1mGenerating dynamic reconfigure files from cfg/MSF_Core.cfg: /workspaces/ros/catkin_ws/devel/include/msf_core/MSF_CoreConfig.h /workspaces/ros/catkin_ws/devel/lib/python3/dist-packages/msf_core/cfg/MSF_CoreConfig.py[0m
+Generating reconfiguration files for MSF_Core in msf_core
+Wrote header file in /workspaces/ros/catkin_ws/devel/include/msf_core/MSF_CoreConfig.h
+[ 28%] Built target msf_core_gencfg
+[35m[1mScanning dependencies of target msf_core[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/msf_core.dir/src/lib/msf_tools.cc.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/msf_core.dir/src/lib/falsecolor.cc.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/msf_core.dir/src/lib/gps_conversion.cc.o[0m
+[ 85%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libsimilaritytransform.so[0m
+[ 85%] Built target similaritytransform
+[100%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libmsf_core.so[0m
+[100%] Built target msf_core

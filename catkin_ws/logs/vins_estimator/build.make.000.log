@@ -1,0 +1,286 @@
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_nodejs[0m
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_eus[0m
+[  0%] Built target nav_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_eus[0m
+[  0%] Built target geometry_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target std_msgs_generate_messages_nodejs[0m
+[  0%] Built target std_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target std_msgs_generate_messages_py[0m
+[  0%] Built target std_msgs_generate_messages_py
+[35m[1mScanning dependencies of target std_msgs_generate_messages_cpp[0m
+[  0%] Built target std_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_cpp[0m
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_nodejs[0m
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_py[0m
+[  0%] Built target actionlib_msgs_generate_messages_py
+[35m[1mScanning dependencies of target actionlib_generate_messages_cpp[0m
+[  0%] Built target actionlib_generate_messages_cpp
+[35m[1mScanning dependencies of target tf_generate_messages_eus[0m
+[  0%] Built target tf_generate_messages_eus
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_lisp[0m
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_eus[0m
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target roscpp_generate_messages_lisp[0m
+[  0%] Built target roscpp_generate_messages_lisp
+[35m[1mScanning dependencies of target actionlib_generate_messages_lisp[0m
+[  0%] Built target actionlib_generate_messages_lisp
+[35m[1mScanning dependencies of target std_msgs_generate_messages_lisp[0m
+[  0%] Built target std_msgs_generate_messages_lisp
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_py[0m
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[35m[1mScanning dependencies of target roscpp_generate_messages_py[0m
+[  0%] Built target roscpp_generate_messages_py
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_eus[0m
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_cpp[0m
+[  0%] Built target nav_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_py[0m
+[  0%] Built target geometry_msgs_generate_messages_py
+[35m[1mScanning dependencies of target roscpp_generate_messages_cpp[0m
+[  0%] Built target roscpp_generate_messages_cpp
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_lisp[0m
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[35m[1mScanning dependencies of target tf_generate_messages_cpp[0m
+[  0%] Built target tf_generate_messages_cpp
+[35m[1mScanning dependencies of target roscpp_generate_messages_nodejs[0m
+[  0%] Built target roscpp_generate_messages_nodejs
+[35m[1mScanning dependencies of target roscpp_generate_messages_eus[0m
+[  0%] Built target roscpp_generate_messages_eus
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_py[0m
+[  0%] Built target sensor_msgs_generate_messages_py
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_eus[0m
+[  0%] Built target tf2_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_nodejs[0m
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_cpp[0m
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_py[0m
+[  0%] Built target tf2_msgs_generate_messages_py
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_lisp[0m
+[  0%] Built target nav_msgs_generate_messages_lisp
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_cpp[0m
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_cpp[0m
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target actionlib_generate_messages_eus[0m
+[  0%] Built target actionlib_generate_messages_eus
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_lisp[0m
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[35m[1mScanning dependencies of target tf_generate_messages_py[0m
+[  0%] Built target tf_generate_messages_py
+[35m[1mScanning dependencies of target std_msgs_generate_messages_eus[0m
+[  0%] Built target std_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_nodejs[0m
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target actionlib_generate_messages_py[0m
+[  0%] Built target actionlib_generate_messages_py
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_py[0m
+[  0%] Built target nav_msgs_generate_messages_py
+[35m[1mScanning dependencies of target tf_generate_messages_lisp[0m
+[  0%] Built target tf_generate_messages_lisp
+[35m[1mScanning dependencies of target tf_generate_messages_nodejs[0m
+[  0%] Built target tf_generate_messages_nodejs
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_nodejs[0m
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_cpp[0m
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_eus[0m
+[  0%] Built target sensor_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_lisp[0m
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_nodejs[0m
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target actionlib_generate_messages_nodejs[0m
+[  0%] Built target actionlib_generate_messages_nodejs
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_lisp[0m
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[35m[1mScanning dependencies of target vins_estimator_lib[0m
+[  5%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/parameters.cpp.o[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/estimator.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/parameters.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/parameters.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 17%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/feature_manager.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/parameters.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/estimator.h:3[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/estimator.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 23%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/factor/pose_local_parameterization.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/parameters.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.h:16[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 29%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/factor/projection_factor.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/factor/../parameters.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/factor/projection_factor.h:8[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/factor/projection_factor.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 35%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/factor/projection_td_factor.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/factor/../parameters.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/factor/projection_td_factor.h:8[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/factor/projection_td_factor.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 41%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/factor/marginalization_factor.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.h:[m[K In member function ‘[01m[Kbool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.h:44:7:[m[K [01;35m[Kwarning: [m[K‘[01m[K*((void*)&<anonymous> +36)[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+   44 | class [01;35m[KFeaturePerId[m[K
+      |       [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.h:18:7:[m[K [01;35m[Kwarning: [m[K‘[01m[Kf_per_fra.FeaturePerFrame::z[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+   18 | class [01;35m[KFeaturePerFrame[m[K
+      |       [01;35m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.h:18:7:[m[K [01;35m[Kwarning: [m[K‘[01m[Kf_per_fra.FeaturePerFrame::is_used[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.h:18:7:[m[K [01;35m[Kwarning: [m[K‘[01m[Kf_per_fra.FeaturePerFrame::parallax[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/feature_manager.h:18:7:[m[K [01;35m[Kwarning: [m[K‘[01m[Kf_per_fra.FeaturePerFrame::dep_gradient[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[ 47%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/utility/utility.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/utility/visualization.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/utility/CameraPoseVisualization.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/utility/../parameters.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/utility/../estimator.h:3[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/utility/visualization.h:19[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/utility/visualization.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 64%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/initial/solve_5pts.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/solve_5pts.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/solve_5pts.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 70%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/initial/initial_aligment.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/initial/initial_sfm.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/eigen.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/initial_sfm.h:9[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/initial_sfm.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/../factor/../parameters.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/../factor/imu_factor.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/initial_alignment.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/initial_aligment.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 82%] [32mBuilding CXX object CMakeFiles/vins_estimator_lib.dir/src/initial/initial_ex_rotation.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/../parameters.h:7[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/initial_ex_rotation.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/initial/initial_ex_rotation.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[ 88%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libvins_estimator_lib.so[0m
+[ 88%] Built target vins_estimator_lib
+[35m[1mScanning dependencies of target vins_estimator[0m
+[ 94%] [32mBuilding CXX object CMakeFiles/vins_estimator.dir/src/estimator_node.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/opt/ros/noetic/include/cv_bridge/cv_bridge.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/vins_estimator/src/estimator_node.cpp:8[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[100%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/vins_estimator/vins_estimator[0m
+/usr/bin/ld: warning: libopencv_calib3d.so.4.2, needed by /workspaces/ros/catkin_ws/devel/lib/libvins_estimator_lib.so, may conflict with libopencv_calib3d.so.3.4
+/usr/bin/ld: warning: libopencv_core.so.4.2, needed by /workspaces/ros/catkin_ws/devel/lib/libvins_estimator_lib.so, may conflict with libopencv_core.so.3.4
+[100%] Built target vins_estimator

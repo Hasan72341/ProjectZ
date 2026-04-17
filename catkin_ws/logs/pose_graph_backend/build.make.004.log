@@ -1,0 +1,989 @@
+[  0%] Built target actionlib_generate_messages_nodejs
+[  0%] Built target std_srvs_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target actionlib_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target comm_msgs_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target std_srvs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target comm_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target tf_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target comm_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target tf_generate_messages_eus
+[  0%] Built target comm_msgs_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target tf_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target std_srvs_generate_messages_lisp
+[  0%] Built target comm_msgs_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target actionlib_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target tf_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_py
+[  0%] Built target tf_generate_messages_nodejs
+[35m[1mScanning dependencies of target pose_graph_backend_lib[0m
+[  4%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/parameter-reader.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/publisher.cpp.o[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/subscriber.cpp.o[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/pose_graph_backend/keyframe.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/pose_graph_backend/system.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/pose_graph_backend/keyframe-database.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/opt/ros/noetic/include/cv_bridge/cv_bridge.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameter-reader.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/parameter-reader.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:42[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameter-reader.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/parameter-reader.cpp:37[m[K:
+/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/TemplatedVocabulary.h: In instantiation of ‘[01m[Kvoid DBoW2::TemplatedVocabulary<TDescriptor, F>::load(const cv::FileStorage&, const string&) [with TDescriptor = cv::Mat; F = DBoW2::FBRISK; std::string = std::__cxx11::basic_string<char>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/TemplatedVocabulary.h:1362:3:[m[K   required from ‘[01m[Kvoid DBoW2::TemplatedVocabulary<TDescriptor, F>::load(const string&) [with TDescriptor = cv::Mat; F = DBoW2::FBRISK; std::string = std::__cxx11::basic_string<char>][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/TemplatedVocabulary.h:443:3:[m[K   required from ‘[01m[KDBoW2::TemplatedVocabulary<TDescriptor, F>::TemplatedVocabulary(const string&) [with TDescriptor = cv::Mat; F = DBoW2::FBRISK; std::string = std::__cxx11::basic_string<char>][m[K’
+[01m[K/usr/include/c++/9/ext/new_allocator.h:146:4:[m[K   required from ‘[01m[Kvoid __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>; _Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; _Tp = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>][m[K’
+[01m[K/usr/include/c++/9/bits/alloc_traits.h:483:4:[m[K   required from ‘[01m[Kstatic void std::allocator_traits<std::allocator<_CharT> >::construct(std::allocator_traits<std::allocator<_CharT> >::allocator_type&, _Up*, _Args&& ...) [with _Up = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>; _Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; _Tp = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>; std::allocator_traits<std::allocator<_CharT> >::allocator_type = std::allocator<DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK> >][m[K’
+[01m[K/usr/include/c++/9/bits/shared_ptr_base.h:548:39:[m[K   required from ‘[01m[Kstd::_Sp_counted_ptr_inplace<_Tp, _Alloc, _Lp>::_Sp_counted_ptr_inplace(_Alloc, _Args&& ...) [with _Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; _Tp = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>; _Alloc = std::allocator<DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK> >; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[01m[K/usr/include/c++/9/bits/shared_ptr_base.h:679:16:[m[K   required from ‘[01m[Kstd::__shared_count<_Lp>::__shared_count(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) [with _Tp = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>; _Alloc = std::allocator<DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK> >; _Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[01m[K/usr/include/c++/9/bits/shared_ptr_base.h:1344:71:[m[K   required from ‘[01m[Kstd::__shared_ptr<_Tp, _Lp>::__shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK> >; _Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; _Tp = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[01m[K/usr/include/c++/9/bits/shared_ptr.h:359:59:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp>::shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK> >; _Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; _Tp = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>][m[K’
+[01m[K/usr/include/c++/9/bits/shared_ptr.h:701:14:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp> std::allocate_shared(const _Alloc&, _Args&& ...) [with _Tp = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>; _Alloc = std::allocator<DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK> >; _Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}][m[K’
+[01m[K/usr/include/c++/9/bits/shared_ptr.h:717:39:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp> std::make_shared(_Args&& ...) [with _Tp = DBoW2::TemplatedVocabulary<cv::Mat, DBoW2::FBRISK>; _Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/parameter-reader.cpp:327:66:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/TemplatedVocabulary.h:1496:6:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::FileNode& cv::FileNode::operator=(const cv::FileNode&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+ 1496 |   fn = fvoc["words"];
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:60[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameter-reader.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/parameter-reader.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/persistence.hpp:1322:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::FileNode[m[K’ has user-provided ‘[01m[Kcv::FileNode::FileNode(const cv::FileNode&)[m[K’
+ 1322 | inline [01;36m[KFileNode[m[K::FileNode(const FileNode& _node) : fs(_node.fs), node(_node.node) {}
+      |        [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:50[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe-database.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/opt/ros/noetic/include/cv_bridge/cv_bridge.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/opt/ros/noetic/include/cv_bridge/cv_bridge.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:[m[K In constructor ‘[01m[Kpgbe::KeyFrame::KeyFrame(const keyframeConstPtr&, const pgbe::SystemParameters&, uint64_t)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:337:36:[m[K [01;35m[Kwarning: [m[K‘[01m[Kpgbe::KeyFrame::voc_ptr_[m[K’ will be initialized after [[01;35m[K-Wreorder[m[K]
+  337 |   std::shared_ptr<BRISKVocabulary> [01;35m[Kvoc_ptr_[m[K;
+      |                                    [01;35m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:272:20:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KDBoW2::BowVector pgbe::KeyFrame::bow_vec_[m[K’ [[01;35m[K-Wreorder[m[K]
+  272 |   DBoW2::BowVector [01;35m[Kbow_vec_[m[K;
+      |                    [01;35m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:46:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K-Wreorder[m[K]
+   46 | [01;35m[KKeyFrame[m[K::KeyFrame(const comm_msgs::keyframeConstPtr &keyframe_msg,
+      | [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/subscriber.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/subscriber.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:[m[K In member function ‘[01m[Kvoid pgbe::KeyFrame::assignFeaturesToGrid()[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:369:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 2, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 2, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  369 |   for (int i = 0; [01;35m[Ki < keypoints_.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:[m[K In member function ‘[01m[Kstd::vector<cv::Mat> pgbe::KeyFrame::toDescriptorVector()[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:385:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  385 |   for (size_t i = 0; [01;35m[Ki < descriptors_.rows[m[K; ++i) {
+      |                      [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:[m[K In member function ‘[01m[Kvoid pgbe::KeyFrame::writeLoopClosureTransform(const string&, std::shared_ptr<pgbe::KeyFrame>, Eigen::Matrix4d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:403:25:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kp_M_S[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  403 |   const Eigen::Vector3d [01;35m[Kp_M_S[m[K = T_M_S_.block<3, 1>(0, 3);
+      |                         [01;35m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:51[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe-database.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:50[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe-database.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:51[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe-database.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:50[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe-database.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:42[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe-database.cpp:[m[K In member function ‘[01m[Kstd::vector<std::shared_ptr<pgbe::KeyFrame>, Eigen::aligned_allocator<std::shared_ptr<pgbe::KeyFrame> > > pgbe::KeyFrameDatabase::detectLoopCandidates(std::shared_ptr<pgbe::KeyFrame>, pgbe::KeyFrameDatabase::KFset, double, int)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe-database.cpp:170:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::__cxx11::list<std::pair<float, std::shared_ptr<pgbe::KeyFrame> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kconst int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  170 |   if ([01;35m[Kscore_and_match.size() > max_loop_candidates[m[K) {
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/publisher.hpp:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:42[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:42[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:42[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:42[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:42[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:[m[K In member function ‘[01m[Kvirtual ceres::CallbackReturnType pgbe::CeresStoppCallback::operator()(const ceres::IterationSummary&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:55:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksummary[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   55 |   ceres::CallbackReturnType operator()([01;35m[Kconst ceres::IterationSummary& summary[m[K) {
+      |                                        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[ 29%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/pose_graph_backend/map.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:51[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:62[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/subscriber.hpp:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/subscriber.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/subscriber.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/subscriber.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:51[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:62[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/subscriber.hpp:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/subscriber.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/subscriber.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/subscriber.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:51[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:62[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/publisher.hpp:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/publisher.hpp:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:51[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:62[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/publisher.hpp:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/publisher.hpp:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:[m[K In member function ‘[01m[Kvoid pgbe::Publisher::publishPCLCallback(const double&, uint64_t, pgbe::Result)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:186:50:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+  186 | void Publisher::publishPCLCallback([01;35m[Kconst double &timestamp[m[K,
+      |                                    [01;35m[K~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:[m[K In member function ‘[01m[Kvoid pgbe::Publisher::publishFusedPCLCallback(uint64_t, const double&, pcl::PointCloud<pcl::PointXYZRGB>::Ptr, const Matrix4d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:194:44:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+  194 |     const uint64_t agent_id, [01;35m[Kconst double &timestamp[m[K,
+      |                              [01;35m[K~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:[m[K In member function ‘[01m[Kvoid pgbe::System::fusedPclConsumerLoop(uint64_t)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:662:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktimestamp[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  662 |       const double [01;35m[Ktimestamp[m[K = fused_pcl_msg->header.stamp.toSec();
+      |                    [01;35m[K^~~~~~~~~[m[K
+[ 33%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/pose_graph_backend/loop-detection.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/map.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:[m[K In member function ‘[01m[Kbool pgbe::KeyFrame::removeLoopClosureConnection(const Identifier&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/keyframe.cpp:188:55:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+  188 |   std::unique_lock<std::mutex> lock(mutex_connections_[01;35m[K)[m[K;
+      |                                                       [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/absolute_pose/frame-noncentral-absolute-adapter.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/map.hpp:50[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/map.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/map.hpp:50[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/map.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/map.hpp:[m[K In constructor ‘[01m[Kpgbe::Map::Map(const pgbe::SystemParameters&, uint64_t)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/map.hpp:200:8:[m[K [01;35m[Kwarning: [m[K‘[01m[Kpgbe::Map::has_init_T_W_M_[m[K’ will be initialized after [[01;35m[K-Wreorder[m[K]
+  200 |   bool [01;35m[Khas_init_T_W_M_[m[K;
+      |        [01;35m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/map.hpp:195:19:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KEigen::Matrix4d pgbe::Map::T_M_O_[m[K’ [[01;35m[K-Wreorder[m[K]
+  195 |   Eigen::Matrix4d [01;35m[KT_M_O_[m[K;
+      |                   [01;35m[K^~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:41:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K-Wreorder[m[K]
+   41 | [01;35m[KMap[m[K::Map(const SystemParameters& params, const uint64_t agent_id)
+      | [01;35m[K^~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:[m[K In member function ‘[01m[Kstd::vector<std::shared_ptr<pgbe::KeyFrame>, Eigen::aligned_allocator<std::shared_ptr<pgbe::KeyFrame> > > pgbe::Map::getMostRecentN(const int&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:146:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<std::shared_ptr<pgbe::KeyFrame>, Eigen::aligned_allocator<std::shared_ptr<pgbe::KeyFrame> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kconst int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  146 |   if ([01;35m[Kkeyframes.size() < N[m[K) {
+      |       [01;35m[K~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:[m[K In member function ‘[01m[Kvoid pgbe::Map::writePosesToFile(const string&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/map.cpp:170:25:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kp_W_M[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  170 |   const Eigen::Vector3d [01;35m[Kp_W_M[m[K = T_W_M_.block<3, 1>(0, 3);
+      |                         [01;35m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/absolute_pose/frame-noncentral-absolute-adapter.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/absolute_pose/frame-noncentral-absolute-adapter.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/absolute_pose/frame-noncentral-absolute-adapter.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/absolute_pose/frame-noncentral-absolute-adapter.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+[ 37%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/pose_graph_backend/image-matching-algorithm.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:38[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:[m[K In member function ‘[01m[Kvirtual ceres::CallbackReturnType pgbe::CeresStoppCallback::operator()(const ceres::IterationSummary&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:55:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksummary[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   55 |   ceres::CallbackReturnType operator()([01;35m[Kconst ceres::IterationSummary& summary[m[K) {
+      |                                        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:[m[K In member function ‘[01m[Kbool pgbe::LoopDetection::addKeyframe(std::shared_ptr<pgbe::KeyFrame>, bool)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:101:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  101 |     if ([01;35m[Knum_matches < parameters_.loop_image_min_matches[m[K) {
+      |         [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:128:34:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  128 |     if ([01;35m[Ksac_prob.inliers_.size() < parameters_.loop_detect_min_sac_inliers[m[K) {
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:162:38:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  162 |     if ([01;35m[Ksac_prob_inv.inliers_.size() <[m[K
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+  163 | [01;35m[K        parameters_.loop_detect_min_sac_inv_inliers[m[K) {
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:[m[K In member function ‘[01m[Kvoid pgbe::LoopDetection::saveMatchingImage(const string&, std::shared_ptr<pgbe::KeyFrame>, std::shared_ptr<pgbe::KeyFrame>, const Matches&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:247:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kyellow[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  247 |   cv::Scalar [01;35m[Kyellow[m[K = cv::Scalar(0, 255, 255);  // yellow
+      |              [01;35m[K^~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:248:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kred[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  248 |   cv::Scalar [01;35m[Kred[m[K = cv::Scalar(0, 0, 255);       // red
+      |              [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/SampleConsensusProblem.hpp:238[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac_problems/absolute_pose/AbsolutePoseSacProblem.hpp:42[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/sac_problems/frame-absolute-pose-sac-problem.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:64[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/subscriber.hpp:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/subscriber.cpp:37[m[K:
+/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp: In instantiation of ‘[01m[Kbool opengv::sac::SampleConsensusProblem<MODEL_T>::isSampleGood(const std::vector<int>&) const [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:53:6:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:54:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksample[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   54 |     [01;35m[Kconst std::vector<int> & sample[m[K) const
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/SampleConsensusProblem.hpp:238[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac_problems/absolute_pose/AbsolutePoseSacProblem.hpp:42[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/sac_problems/frame-absolute-pose-sac-problem.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:64[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/publisher.hpp:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:37[m[K:
+/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp: In instantiation of ‘[01m[Kbool opengv::sac::SampleConsensusProblem<MODEL_T>::isSampleGood(const std::vector<int>&) const [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:53:6:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:54:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksample[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   54 |     [01;35m[Kconst std::vector<int> & sample[m[K) const
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[ 41%] [32mBuilding CXX object CMakeFiles/pose_graph_backend_lib.dir/src/pose_graph_backend/optimizer.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/publisher.hpp:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/publisher.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geodetic_utils/include/geodetic_utils/geodetic_conv.hpp:[m[K At global scope:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geodetic_utils/include/geodetic_utils/geodetic_conv.hpp:13:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kgeodetic_converter::kFlattening[m[K’ defined but not used [[01;35m[K-Wunused-variable[m[K]
+   13 | static double [01;35m[KkFlattening[m[K = 1 / 298.257223563;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/subscriber.hpp:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/subscriber.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geodetic_utils/include/geodetic_utils/geodetic_conv.hpp:[m[K At global scope:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geodetic_utils/include/geodetic_utils/geodetic_conv.hpp:13:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kgeodetic_converter::kFlattening[m[K’ defined but not used [[01;35m[K-Wunused-variable[m[K]
+   13 | static double [01;35m[KkFlattening[m[K = 1 / 298.257223563;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/features2d.hpp:47[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/features2d/features2d.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/agast/include/agast/wrap-opencv.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/internal/hamming.h:50[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/image-matching-algorithm.hpp:39[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/image-matching-algorithm.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/SampleConsensusProblem.hpp:238[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac_problems/absolute_pose/AbsolutePoseSacProblem.hpp:42[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/sac_problems/frame-absolute-pose-sac-problem.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:37[m[K:
+/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp: In instantiation of ‘[01m[Kbool opengv::sac::SampleConsensusProblem<MODEL_T>::isSampleGood(const std::vector<int>&) const [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:109:8:[m[K   required from ‘[01m[Kvoid opengv::sac::SampleConsensusProblem<MODEL_T>::getSamples(int&, std::vector<int>&) [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/Ransac.hpp:68:5:[m[K   required from ‘[01m[Kbool opengv::sac::Ransac<PROBLEM_T>::computeModel(int) [with PROBLEM_T = opengv::sac_problems::absolute_pose::FrameAbsolutePoseSacProblem][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/loop-detection.cpp:122:28:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:54:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksample[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   54 |     [01;35m[Kconst std::vector<int> & sample[m[K) const
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/image-matching-algorithm.hpp:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/image-matching-algorithm.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/features2d.hpp:47[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/features2d/features2d.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/agast/include/agast/wrap-opencv.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/internal/hamming.h:50[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/image-matching-algorithm.hpp:39[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/image-matching-algorithm.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/image-matching-algorithm.hpp:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/image-matching-algorithm.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/features2d.hpp:47[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/features2d/features2d.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/agast/include/agast/wrap-opencv.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/internal/hamming.h:50[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/image-matching-algorithm.hpp:39[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/image-matching-algorithm.cpp:37[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:36[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/image-matching-algorithm.cpp:[m[K In member function ‘[01m[Kbool pgbe::ImageMatchingAlgorithm::verifyMatch(size_t, size_t) const[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/image-matching-algorithm.cpp:93:49:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KindexA[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   93 | bool ImageMatchingAlgorithm::verifyMatch([01;35m[Ksize_t indexA[m[K, size_t indexB) const {
+      |                                          [01;35m[K~~~~~~~^~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/image-matching-algorithm.cpp:93:64:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KindexB[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   93 | bool ImageMatchingAlgorithm::verifyMatch(size_t indexA, [01;35m[Ksize_t indexB[m[K) const {
+      |                                                         [01;35m[K~~~~~~~^~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/SampleConsensusProblem.hpp:238[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac_problems/absolute_pose/AbsolutePoseSacProblem.hpp:42[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/sac_problems/frame-absolute-pose-sac-problem.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:64[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:43[m[K:
+/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp: In instantiation of ‘[01m[Kbool opengv::sac::SampleConsensusProblem<MODEL_T>::isSampleGood(const std::vector<int>&) const [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:53:6:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:54:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksample[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   54 |     [01;35m[Kconst std::vector<int> & sample[m[K) const
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/system.cpp:43[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geodetic_utils/include/geodetic_utils/geodetic_conv.hpp:[m[K At global scope:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geodetic_utils/include/geodetic_utils/geodetic_conv.hpp:13:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kgeodetic_converter::kFlattening[m[K’ defined but not used [[01;35m[K-Wunused-variable[m[K]
+   13 | static double [01;35m[KkFlattening[m[K = 1 / 298.257223563;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:53[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:36[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:53[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:36[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:53[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:[m[K In member function ‘[01m[Kvirtual ceres::CallbackReturnType pgbe::CeresStoppCallback::operator()(const ceres::IterationSummary&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/optimizer.hpp:55:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksummary[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   55 |   ceres::CallbackReturnType operator()([01;35m[Kconst ceres::IterationSummary& summary[m[K) {
+      |                                        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:[m[K In static member function ‘[01m[Kstatic bool pgbe::Optimizer::computeGPSalignment(const OdomGPScombinedVector&, const Vector3d&, Eigen::Matrix4d&, Eigen::Matrix4d&, pgbe::SystemParameters&, pgbe::OdomGPScombinedQueue&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:93:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kconst int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+   93 |   for (size_t i = 0; [01;35m[Ki < num_corr[m[K; ++i) {
+      |                      [01;35m[K~~^~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:106:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kconst int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  106 |   for (size_t i = 0; [01;35m[Ki < num_corr[m[K; ++i) {
+      |                      [01;35m[K~~^~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:181:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kconst int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  181 |   for (size_t i = 0; [01;35m[Ki < num_corr[m[K; ++i) {
+      |                      [01;35m[K~~^~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:[m[K In static member function ‘[01m[Kstatic int pgbe::Optimizer::optimizeRelativePose(std::shared_ptr<pgbe::KeyFrame>, std::shared_ptr<pgbe::KeyFrame>, const Matches&, const Matches&, Eigen::Matrix4d&, pgbe::SystemParameters&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:441:37:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  441 |   if ([01;35m[Knum_correspondences - num_bad < params.rel_pose_corr_min[m[K) {
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:[m[K In static member function ‘[01m[Kstatic void pgbe::Optimizer::optimizeMapPoseGraph(const MapVec&, bool*, pgbe::SystemParameters&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:462:24:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kloss_function[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  462 |   ceres::LossFunction* [01;35m[Kloss_function[m[K;
+      |                        [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:767:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knum_residuals_odom[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  767 |   int [01;35m[Knum_residuals_odom[m[K = problem.NumResidualBlocks();
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:891:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knum_residuals[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  891 |   int [01;35m[Knum_residuals[m[K = problem.NumResidualBlocks();
+      |       [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:[m[K In static member function ‘[01m[Kstatic void pgbe::Optimizer::optimizeLocalPoseGraph(std::shared_ptr<pgbe::Map>, const size_t&, bool*, pgbe::SystemParameters&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:1025:24:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kloss_function[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+ 1025 |   ceres::LossFunction* [01;35m[Kloss_function[m[K;
+      |                        [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:1199:23:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstop_callback[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1199 |   CeresStoppCallback* [01;35m[Kstop_callback[m[K = new CeresStoppCallback(stop_flag);
+      |                       [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:47[m[K:
+/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/reprojection-error/relative-euclidean.h: In instantiation of ‘[01m[Krobopt::reprojection::RelativeEuclideanReprError<CameraType, DistortionType>::RelativeEuclideanReprError(const Vector2d&, double, const CameraType*, const Vector3d&, robopt::defs::visual::RelativeProjectionType) [with CameraType = aslam::Camera; DistortionType = aslam::EquidistantDistortion; Eigen::Vector2d = Eigen::Matrix<double, 2, 1>; Eigen::Vector3d = Eigen::Matrix<double, 3, 1>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_backend/optimizer.cpp:378:66:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/reprojection-error/relative-euclidean.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[Krobopt::reprojection::RelativeEuclideanReprError<aslam::Camera, aslam::EquidistantDistortion>::camera_ptr_[m[K’ will be initialized after [[01;35m[K-Wreorder[m[K]
+  102 |   const CameraType* [01;35m[Kcamera_ptr_[m[K;
+      |                     [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/reprojection-error/relative-euclidean.h:100:19:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KEigen::Vector3d robopt::reprojection::RelativeEuclideanReprError<aslam::Camera, aslam::EquidistantDistortion>::point_ref_[m[K’ [[01;35m[K-Wreorder[m[K]
+  100 |   Eigen::Vector3d [01;35m[Kpoint_ref_[m[K;
+      |                   [01;35m[K^~~~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/robopt_open/include/robopt_open/reprojection-error/relative-euclidean.h:71:3:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K-Wreorder[m[K]
+   71 |   [01;35m[KRelativeEuclideanReprError[m[K(
+      |   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[ 45%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libpose_graph_backend_lib.so[0m
+[ 91%] Built target pose_graph_backend_lib
+[35m[1mScanning dependencies of target pose_graph_node[0m
+[ 95%] [32mBuilding CXX object CMakeFiles/pose_graph_node.dir/src/pose_graph_node.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameter-reader.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_node.cpp:45[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:51[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:62[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_node.cpp:46[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setClip(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:211:55:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  211 |             void setClip(const Vec2d &clip) { clip_ = [01;35m[Kclip[m[K; }
+      |                                                       [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameter-reader.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_node.cpp:45[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:104[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/keyframe-database.hpp:51[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:62[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_node.cpp:46[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:[m[K In member function ‘[01m[Kvoid cv::viz::Camera::setFov(const Vec2d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/viz/types.hpp:217:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  217 |             void setFov(const Vec2d& fov) { fov_ = [01;35m[Kfov[m[K; }
+      |                                                    [01;35m[K^~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:101[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv/cv.h:63[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/thirdparty/DBoW2/DBoW2/FBRISK.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/brisk-vocabulary.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameters.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/parameter-reader.hpp:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_node.cpp:45[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/SampleConsensusProblem.hpp:238[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac_problems/absolute_pose/AbsolutePoseSacProblem.hpp:42[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/opengv/sac_problems/frame-absolute-pose-sac-problem.hpp:41[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/loop-detection.hpp:49[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:64[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_node.cpp:46[m[K:
+/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp: In instantiation of ‘[01m[Kbool opengv::sac::SampleConsensusProblem<MODEL_T>::isSampleGood(const std::vector<int>&) const [with MODEL_T = Eigen::Matrix<double, 3, 4>][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:53:6:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/opengv/include/opengv/sac/implementation/SampleConsensusProblem.hpp:54:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksample[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   54 |     [01;35m[Kconst std::vector<int> & sample[m[K) const
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/include/pose_graph_backend/system.hpp:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/pose_graph_backend/src/pose_graph_node.cpp:46[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geodetic_utils/include/geodetic_utils/geodetic_conv.hpp:[m[K At global scope:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geodetic_utils/include/geodetic_utils/geodetic_conv.hpp:13:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kgeodetic_converter::kFlattening[m[K’ defined but not used [[01;35m[K-Wunused-variable[m[K]
+   13 | static double [01;35m[KkFlattening[m[K = 1 / 298.257223563;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+[100%] [32m[1mLinking CXX executable /workspaces/ros/catkin_ws/devel/lib/pose_graph_backend/pose_graph_node[0m
+/usr/bin/ld: warning: libopencv_core.so.4.2, needed by /workspaces/ros/catkin_ws/devel/lib/libpose_graph_backend_lib.so, may conflict with libopencv_core.so.3.4
+[100%] Built target pose_graph_node

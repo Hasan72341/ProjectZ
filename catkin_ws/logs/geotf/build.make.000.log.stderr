@@ -1,0 +1,11 @@
+make[2]: Warning: File 'CMakeFiles/geotf.dir/depend.make' has modification time 0.0032 s in the future
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geotf/src/geodetic_converter.cc:[m[K In member function ‘[01m[Kbool geotf::GeodeticConverter::addFrameByWKT(const string&, const string&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geotf/src/geodetic_converter.cc:203:48:[m[K [01;35m[Kwarning: [m[K‘[01m[KOGRErr OGRSpatialReference::importFromWkt(char**)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+  203 |   OGRErr err = spatial_ref->importFromWkt(&data[01;35m[K)[m[K;
+      |                                                [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geotf/include/geotf/geodetic_converter.h:8[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/geodetic_utils/geotf/src/geodetic_converter.cc:1[m[K:
+[01m[K/usr/include/gdal/ogr_spatialref.h:204:17:[m[K [01;36m[Knote: [m[Kdeclared here
+  204 |     OGRErr      [01;36m[KimportFromWkt[m[K( char ** )
+      |                 [01;36m[K^~~~~~~~~~~~~[m[K
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.

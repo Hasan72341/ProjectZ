@@ -1,0 +1,19 @@
+[31m[1mCMake Error[0m at /workspaces/ros/catkin_ws/devel/share/catkin_simple/cmake/catkin_simple-extras.cmake:38 (find_package):
+  By not providing "Findinteractive_markers.cmake" in CMAKE_MODULE_PATH this
+  project has asked CMake to find a package configuration file provided by
+  "interactive_markers", but CMake did not find one.
+
+  Could not find a package configuration file provided by
+  "interactive_markers" with any of the following names:
+
+    interactive_markersConfig.cmake
+    interactive_markers-config.cmake
+
+  Add the installation prefix of "interactive_markers" to CMAKE_PREFIX_PATH
+  or set "interactive_markers_DIR" to a directory containing one of the above
+  files.  If "interactive_markers" provides a separate development package or
+  SDK, be sure it has been installed.
+[36mCall Stack (most recent call first):[0m
+  CMakeLists.txt:5 (catkin_simple)
+
+

@@ -1,0 +1,124 @@
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/DBoW/FBrief.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/DBoW/FBrief.cpp:14[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/pose_graph.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/pose_graph.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/keyframe.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/keyframe.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/utility/CameraPoseVisualization.h:9[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/utility/CameraPoseVisualization.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h:20[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/DBoW/ScoringObject.cpp:11[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/pose_graph.cpp:[m[K In member function ‘[01m[Kvoid PoseGraph::addKeyFrame(KeyFrame*, bool)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/pose_graph.cpp:70:6:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kloop_index[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   70 |  int [01;35m[Kloop_index[m[K = -1;
+      |      [01;35m[K^~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/opencv.hpp:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/DVision/BRIEF.h:32[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/DVision/BRIEF.cpp:13[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/VocabularyBinary.cpp:2[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/VocabularyBinary.cpp:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/VocabularyBinary.hpp:[m[K In constructor ‘[01m[KVINSLoop::Vocabulary::Vocabulary()[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/VocabularyBinary.hpp:31:11:[m[K [01;35m[Kwarning: [m[K‘[01m[KVINSLoop::Vocabulary::nodes[m[K’ will be initialized after [[01;35m[K-Wreorder[m[K]
+   31 |     Node* [01;35m[Knodes[m[K;
+      |           [01;35m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/VocabularyBinary.hpp:29:13:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kint32_t VINSLoop::Vocabulary::nWords[m[K’ [[01;35m[K-Wreorder[m[K]
+   29 |     int32_t [01;35m[KnWords[m[K;
+      |             [01;35m[K^~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/ThirdParty/VocabularyBinary.cpp:5:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K-Wreorder[m[K]
+    5 | [01;35m[KVINSLoop[m[K::Vocabulary::Vocabulary()
+      | [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/opt/ros/noetic/include/cv_bridge/cv_bridge.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/pose_graph_node.cpp:10[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/pose_graph_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/vins_client_server/pose_graph/src/pose_graph_node.cpp:487:9:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[KLOAD_PREVIOUS_POSE_GRAPH[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  487 |     int [01;35m[KLOAD_PREVIOUS_POSE_GRAPH[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/bin/ld: warning: libopencv_calib3d.so.3.4, needed by /workspaces/ros/catkin_ws/devel/lib/libCalibration.so, may conflict with libopencv_calib3d.so.4.2
+/usr/bin/ld: warning: libopencv_highgui.so.3.4, needed by /workspaces/ros/catkin_ws/devel/lib/libCalibration.so, may conflict with libopencv_highgui.so.4.2

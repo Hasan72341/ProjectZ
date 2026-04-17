@@ -1,0 +1,17 @@
+services:
+  ros-arm64:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    platform: linux/arm64
+    container_name: ros-noetic-arm64
+    stdin_open: true
+    tty: true
+    working_dir: /workspaces
+    environment:
+      - DISPLAY=host.docker.internal:0
+      - QT_X11_NO_MITSHM=1
+      - LIBGL_ALWAYS_SOFTWARE=1
+      - ROS_DISTRO=noetic
+    volumes:
+      - ..:/workspaces/ros

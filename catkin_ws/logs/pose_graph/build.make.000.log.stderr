@@ -1,0 +1,4 @@
+[01m[Kc++:[m[K [01;31m[Kerror: [m[Kunrecognized command line option ‘[01m[K-mssse3[m[K’
+make[2]: *** [CMakeFiles/pose_graph_lib.dir/build.make:63: CMakeFiles/pose_graph_lib.dir/src/pose_graph.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:668: CMakeFiles/pose_graph_lib.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

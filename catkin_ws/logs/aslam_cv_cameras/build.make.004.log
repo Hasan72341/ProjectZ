@@ -1,0 +1,188 @@
+[35m[1mScanning dependencies of target aslam_cv_cameras[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/aslam_cv_cameras.dir/src/camera-3d-lidar.cc.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/aslam_cv_cameras.dir/src/camera-unified-projection.cc.o[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/aslam_cv_cameras.dir/src/camera-factory.cc.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/aslam_cv_cameras.dir/src/camera-pinhole.cc.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/aslam_cv_cameras.dir/src/camera.cc.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/aslam_cv_cameras.dir/src/random-camera-generator.cc.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/aslam_cv_cameras.dir/src/ncamera.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-factory.h:10[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/ncamera.cc:6[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/camera-pinhole.cc:4[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-3d-lidar.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/camera-3d-lidar.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-factory.h:10[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/camera-factory.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/camera.cc:5[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-unified-projection.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/camera-unified-projection.cc:3[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/random-camera-generator.h:16[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/random-camera-generator.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/camera-3d-lidar.cc:1[m[K:
+/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-3d-lidar.h: In instantiation of ‘[01m[Kstatic aslam::Camera3DLidar::UniquePtr aslam::Camera3DLidar::createTestCameraUnique() [with DistortionType = aslam::NullDistortion; aslam::Camera3DLidar::UniquePtr = std::unique_ptr<aslam::Camera3DLidar, internal::aligned_delete<aslam::Camera3DLidar> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-3d-lidar.h:229:57:[m[K   required from ‘[01m[Kstatic aslam::Camera3DLidar::Ptr aslam::Camera3DLidar::createTestCamera() [with DistortionType = aslam::NullDistortion; aslam::Camera3DLidar::Ptr = std::shared_ptr<aslam::Camera3DLidar>][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/camera-3d-lidar.cc:149:68:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-3d-lidar.h:248:28:[m[K [01;35m[Kwarning: [m[Kmoving a local object in a return statement prevents copy elision [[01;35m[K-Wpessimizing-move[m[K]
+  248 |     return std::move(camera[01;35m[K)[m[K;
+      |                            [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-3d-lidar.h:248:28:[m[K [01;36m[Knote: [m[Kremove ‘[01m[Kstd::move[m[K’ call
+In file included from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/random-camera-generator.h:16[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/random-camera-generator.cc:1[m[K:
+/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h: In instantiation of ‘[01m[Kstatic aslam::PinholeCamera::UniquePtr aslam::PinholeCamera::createTestCameraUnique() [with DistortionType = aslam::RadTanDistortion; aslam::PinholeCamera::UniquePtr = std::unique_ptr<aslam::PinholeCamera, internal::aligned_delete<aslam::PinholeCamera> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:243:57:[m[K   required from ‘[01m[Kstatic aslam::PinholeCamera::Ptr aslam::PinholeCamera::createTestCamera() [with DistortionType = aslam::RadTanDistortion; aslam::PinholeCamera::Ptr = std::shared_ptr<aslam::PinholeCamera>][m[K’
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/src/random-camera-generator.cc:20:76:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:255:28:[m[K [01;35m[Kwarning: [m[Kmoving a local object in a return statement prevents copy elision [[01;35m[K-Wpessimizing-move[m[K]
+  255 |     return std::move(camera[01;35m[K)[m[K;
+      |                            [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera-pinhole.h:255:28:[m[K [01;36m[Knote: [m[Kremove ‘[01m[Kstd::move[m[K’ call
+[ 66%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libaslam_cv_cameras.so[0m
+[100%] Built target aslam_cv_cameras

@@ -1,0 +1,60 @@
+[  7%] [34m[1mRunning C++ protocol buffer compiler on proto/aslam/common/id.proto.[0m
+[libprotobuf WARNING google/protobuf/compiler/parser.cc:562] No syntax specified for the proto file: aslam/common/id.proto. Please use 'syntax = "proto2";' or 'syntax = "proto3";' to specify a syntax version. (Defaulted to proto2 syntax.)
+[35m[1mScanning dependencies of target aslam_cv_common[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/channel.cc.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/channel-serialization.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/channel-serialization.h:12[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/channel.h:22[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/src/channel.cc:4[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[ 28%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/covariance-helpers.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/channel-serialization.h:12[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/src/channel-serialization.cc:2[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[ 35%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/hash-id.cc.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/reader-first-reader-writer-lock.cc.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/reader-writer-lock.cc.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/sensor.cc.o[0m
+[ 64%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/statistics.cc.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/thread-pool.cc.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/timer.cc.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/src/internal/unique-id.cc.o[0m
+[ 85%] [34m[1mRunning C++ protocol buffer compiler on proto/aslam/common/id.proto.[0m
+[libprotobuf WARNING google/protobuf/compiler/parser.cc:562] No syntax specified for the proto file: aslam/common/id.proto. Please use 'syntax = "proto2";' or 'syntax = "proto3";' to specify a syntax version. (Defaulted to proto2 syntax.)
+[ 92%] [32mBuilding CXX object CMakeFiles/aslam_cv_common.dir/compiled_proto/aslam/common/id.pb.cc.o[0m
+[100%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libaslam_cv_common.so[0m
+[100%] Built target aslam_cv_common

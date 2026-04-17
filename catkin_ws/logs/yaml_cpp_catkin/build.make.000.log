@@ -1,0 +1,759 @@
+[35m[1mScanning dependencies of target yaml_cpp_src[0m
+[ 12%] [34m[1mCreating directories for 'yaml_cpp_src'[0m
+[ 25%] [34m[1mPerforming download step (git clone) for 'yaml_cpp_src'[0m
+Cloning into 'yaml_cpp_src'...
+Note: switching to '11607eb5bf1258641d80f7051e7cf09e317b4746'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 11607eb fix some warnings in public headers (#486)
+[ 37%] [34m[1mPerforming patch step for 'yaml_cpp_src'[0m
+patching file CMakeLists.txt
+patching file test/CMakeLists.txt
+patching file util/CMakeLists.txt
+patching file yaml-cpp.pc.cmake
+[ 50%] [34m[1mNo update step for 'yaml_cpp_src'[0m
+[ 62%] [34m[1mPerforming configure step for 'yaml_cpp_src'[0m
+CMake Deprecation Warning at CMakeLists.txt:9 (cmake_policy):
+  The OLD behavior for policy CMP0012 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+CMake Deprecation Warning at CMakeLists.txt:13 (cmake_policy):
+  The OLD behavior for policy CMP0015 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test FLAG_WEXTRA
+-- Performing Test FLAG_WEXTRA - Success
+-- Found PythonInterp: /usr/bin/python3.8 (found version "3.8.10") 
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src-build
+[ 75%] [34m[1mPerforming build step for 'yaml_cpp_src'[0m
+[35m[1mScanning dependencies of target yaml-cpp0.5[0m
+[  1%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/binary.cpp.o[0m
+[  3%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/convert.cpp.o[0m
+[35m[1mScanning dependencies of target gmock[0m
+[  5%] [32mBuilding CXX object test/gmock-1.7.0/CMakeFiles/gmock.dir/gtest/src/gtest-all.cc.o[0m
+[  6%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/directives.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/emit.cpp.o[0m
+[ 10%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/emitfromevents.cpp.o[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/emitter.cpp.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/emitterstate.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/emitterutils.cpp.o[0m
+[35m[1mScanning dependencies of target gmock_main[0m
+[ 16%] [32mBuilding CXX object test/gmock-1.7.0/CMakeFiles/gmock_main.dir/gtest/src/gtest-all.cc.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/exceptions.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/exp.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/memory.cpp.o[0m
+[ 23%] [32mBuilding CXX object test/gmock-1.7.0/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/node.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/node_data.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3627:23:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >::StrEqualityMatcher(const testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StrEqualityMatcher<StringType>::operator=(const testing::internal::StrEqualityMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1118:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1118 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StrEqualityMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3656:17:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >::HasSubstrMatcher(const testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::HasSubstrMatcher<StringType>::operator=(const testing::internal::HasSubstrMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1165:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1165 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(HasSubstrMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3663:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >::StartsWithMatcher(const testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StartsWithMatcher<StringType>::operator=(const testing::internal::StartsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1212:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1212 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StartsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3670:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >::EndsWithMatcher(const testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::EndsWithMatcher<StringType>::operator=(const testing::internal::EndsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1258:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1258 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(EndsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::MatchesRegexMatcher][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::MatchesRegexMatcher][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3677:75:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::MatchesRegexMatcher::MatchesRegexMatcher(const testing::internal::MatchesRegexMatcher&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::MatchesRegexMatcher[m[K’ has user-provided ‘[01m[Kvoid testing::internal::MatchesRegexMatcher::operator=(const testing::internal::MatchesRegexMatcher&)[m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1307:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1307 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(MatchesRegexMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3702:23:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >::StrEqualityMatcher(const testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StrEqualityMatcher<StringType>::operator=(const testing::internal::StrEqualityMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1118:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1118 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StrEqualityMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3731:17:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >::HasSubstrMatcher(const testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::HasSubstrMatcher<StringType>::operator=(const testing::internal::HasSubstrMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1165:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1165 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(HasSubstrMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3738:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >::StartsWithMatcher(const testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StartsWithMatcher<StringType>::operator=(const testing::internal::StartsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1212:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1212 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StartsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3745:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >::EndsWithMatcher(const testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::EndsWithMatcher<StringType>::operator=(const testing::internal::EndsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1258:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1258 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(EndsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[ 28%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/nodebuilder.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/nodeevents.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/null.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/ostream_wrapper.cpp.o[0m
+[ 35%] [32m[1mLinking CXX shared library libgmock.so[0m
+[ 35%] Built target gmock
+[ 36%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/parse.cpp.o[0m
+[ 38%] [32mBuilding CXX object test/gmock-1.7.0/CMakeFiles/gmock_main.dir/src/gmock-all.cc.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/parser.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3627:23:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >::StrEqualityMatcher(const testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StrEqualityMatcher<StringType>::operator=(const testing::internal::StrEqualityMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1118:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1118 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StrEqualityMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3656:17:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >::HasSubstrMatcher(const testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::HasSubstrMatcher<StringType>::operator=(const testing::internal::HasSubstrMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1165:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1165 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(HasSubstrMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3663:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >::StartsWithMatcher(const testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StartsWithMatcher<StringType>::operator=(const testing::internal::StartsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1212:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1212 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StartsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3670:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >::EndsWithMatcher(const testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::EndsWithMatcher<StringType>::operator=(const testing::internal::EndsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1258:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1258 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(EndsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::MatchesRegexMatcher][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::MatchesRegexMatcher][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3677:75:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::MatchesRegexMatcher::MatchesRegexMatcher(const testing::internal::MatchesRegexMatcher&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::MatchesRegexMatcher[m[K’ has user-provided ‘[01m[Kvoid testing::internal::MatchesRegexMatcher::operator=(const testing::internal::MatchesRegexMatcher&)[m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1307:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1307 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(MatchesRegexMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3702:23:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >::StrEqualityMatcher(const testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StrEqualityMatcher<StringType>::operator=(const testing::internal::StrEqualityMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1118:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1118 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StrEqualityMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3731:17:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >::HasSubstrMatcher(const testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::HasSubstrMatcher<StringType>::operator=(const testing::internal::HasSubstrMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1165:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1165 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(HasSubstrMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3738:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >::StartsWithMatcher(const testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StartsWithMatcher<StringType>::operator=(const testing::internal::StartsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1212:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1212 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StartsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3745:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >::EndsWithMatcher(const testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock-all.cc:40[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::EndsWithMatcher<StringType>::operator=(const testing::internal::EndsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1258:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1258 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(EndsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[ 41%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/regex_yaml.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/scanner.cpp.o[0m
+[ 45%] [32mBuilding CXX object test/gmock-1.7.0/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/scanscalar.cpp.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3627:23:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >::StrEqualityMatcher(const testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StrEqualityMatcher<StringType>::operator=(const testing::internal::StrEqualityMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1118:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1118 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StrEqualityMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3656:17:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >::HasSubstrMatcher(const testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::HasSubstrMatcher<StringType>::operator=(const testing::internal::HasSubstrMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1165:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1165 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(HasSubstrMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3663:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >::StartsWithMatcher(const testing::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StartsWithMatcher<StringType>::operator=(const testing::internal::StartsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1212:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1212 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StartsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3670:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >::EndsWithMatcher(const testing::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<char> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::EndsWithMatcher<StringType>::operator=(const testing::internal::EndsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<char>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1258:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1258 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(EndsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::MatchesRegexMatcher][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::MatchesRegexMatcher][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3677:75:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::MatchesRegexMatcher::MatchesRegexMatcher(const testing::internal::MatchesRegexMatcher&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::MatchesRegexMatcher[m[K’ has user-provided ‘[01m[Kvoid testing::internal::MatchesRegexMatcher::operator=(const testing::internal::MatchesRegexMatcher&)[m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1307:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1307 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(MatchesRegexMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3702:23:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >::StrEqualityMatcher(const testing::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StrEqualityMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StrEqualityMatcher<StringType>::operator=(const testing::internal::StrEqualityMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1118:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1118 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StrEqualityMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3731:17:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >::HasSubstrMatcher(const testing::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::HasSubstrMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::HasSubstrMatcher<StringType>::operator=(const testing::internal::HasSubstrMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1165:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1165 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(HasSubstrMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3738:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >::StartsWithMatcher(const testing::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::StartsWithMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::StartsWithMatcher<StringType>::operator=(const testing::internal::StartsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1212:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1212 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(StartsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-spec-builders.h:75[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-generated-function-mockers.h:43[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:61[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h: In instantiation of ‘[01m[Ktesting::PolymorphicMatcher<Impl>::PolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:472:10:[m[K   required from ‘[01m[Ktesting::PolymorphicMatcher<Impl> testing::MakePolymorphicMatcher(const Impl&) [with Impl = testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >][m[K’
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:3745:14:[m[K   required from here
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:407:67:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >::EndsWithMatcher(const testing::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  407 |   explicit PolymorphicMatcher(const Impl& an_impl) : impl_(an_impl[01;35m[K)[m[K {}
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-linked_ptr.h:74[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-port.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-generated-internal-utils.h:44[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/internal/gmock-internal-utils.h:45[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-actions.h:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock.h:58[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/src/gmock_main.cc:33[m[K:
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/gtest/include/gtest/internal/gtest-port.h:722:8:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Ktesting::internal::EndsWithMatcher<std::__cxx11::basic_string<wchar_t> >[m[K’ has user-provided ‘[01m[Kvoid testing::internal::EndsWithMatcher<StringType>::operator=(const testing::internal::EndsWithMatcher<StringType>&) [with StringType = std::__cxx11::basic_string<wchar_t>][m[K’
+  722 |   void [01;36m[Koperator[m[K=(type const &)
+      |        [01;36m[K^~~~~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/src/yaml_cpp_src/test/gmock-1.7.0/include/gmock/gmock-matchers.h:1258:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KGTEST_DISALLOW_ASSIGN_[m[K’
+ 1258 |   [01;36m[KGTEST_DISALLOW_ASSIGN_[m[K(EndsWithMatcher);
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[ 48%] [32m[1mLinking CXX shared library libgmock_main.so[0m
+[ 48%] Built target gmock_main
+[35m[1mScanning dependencies of target gtest[0m
+[ 50%] [32mBuilding CXX object test/gmock-1.7.0/gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/scantag.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/scantoken.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/simplekey.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/singledocparser.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/stream.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/tag.cpp.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/contrib/graphbuilder.cpp.o[0m
+[ 63%] [32mBuilding CXX object CMakeFiles/yaml-cpp0.5.dir/src/contrib/graphbuilderadapter.cpp.o[0m
+[ 65%] [32m[1mLinking CXX shared library libgtest.so[0m
+[ 65%] Built target gtest
+[ 66%] [32m[1mLinking CXX shared library libyaml-cpp0.5.so[0m
+[ 66%] Built target yaml-cpp0.5
+[35m[1mScanning dependencies of target read[0m
+[ 68%] [32mBuilding CXX object util/CMakeFiles/read.dir/read.cpp.o[0m
+[ 70%] [32m[1mLinking CXX executable read[0m
+/usr/bin/ld: cannot find -lyaml-cpp
+collect2: error: ld returned 1 exit status
+make[5]: *** [util/CMakeFiles/read.dir/build.make:84: util/read] Error 1
+make[4]: *** [CMakeFiles/Makefile2:412: util/CMakeFiles/read.dir/all] Error 2
+make[3]: *** [Makefile:141: all] Error 2
+make[2]: *** [CMakeFiles/yaml_cpp_src.dir/build.make:113: yaml_cpp_src-prefix/src/yaml_cpp_src-stamp/yaml_cpp_src-build] Error 2
+make[1]: *** [CMakeFiles/Makefile2:304: CMakeFiles/yaml_cpp_src.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

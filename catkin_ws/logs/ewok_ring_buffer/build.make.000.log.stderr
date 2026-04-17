@@ -1,0 +1,7 @@
+[01m[K/workspaces/ros/catkin_ws/src/ewok/ewok_ring_buffer/src/tum_rgbd_ring_buffer_example.cpp:28:10:[m[K [01;31m[Kfatal error: [m[Kopencv2/core/core.hpp: No such file or directory
+   28 | #include [01;31m[K<opencv2/core/core.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+make[2]: *** [CMakeFiles/tum_rgbd_ring_buffer_example.dir/build.make:63: CMakeFiles/tum_rgbd_ring_buffer_example.dir/src/tum_rgbd_ring_buffer_example.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:392: CMakeFiles/tum_rgbd_ring_buffer_example.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

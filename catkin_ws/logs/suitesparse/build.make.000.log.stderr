@@ -1,0 +1,33 @@
+--2026-04-17 11:18:18--  https://github.com/ethz-asl/thirdparty_library_binaries/raw/master/SuiteSparse-4.2.1.tar.gz
+Resolving github.com (github.com)... 20.207.73.82
+Connecting to github.com (github.com)|20.207.73.82|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://raw.githubusercontent.com/ethz-asl/thirdparty_library_binaries/master/SuiteSparse-4.2.1.tar.gz [following]
+--2026-04-17 11:18:19--  https://raw.githubusercontent.com/ethz-asl/thirdparty_library_binaries/master/SuiteSparse-4.2.1.tar.gz
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.109.133, 185.199.111.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 22541409 (21M) [application/octet-stream]
+Saving to: ‘SuiteSparse-4.2.1.tar.gz’
+
+SuiteSparse-4.2.1.t   0%[                    ]       0  --.-KB/s               SuiteSparse-4.2.1.t   1%[                    ] 248.00K  1.19MB/s               SuiteSparse-4.2.1.t   2%[                    ] 568.00K  1.37MB/s               SuiteSparse-4.2.1.t   5%[>                   ]   1.12M  1.84MB/s               SuiteSparse-4.2.1.t   8%[>                   ]   1.76M  2.17MB/s               SuiteSparse-4.2.1.t  12%[=>                  ]   2.62M  2.59MB/s               SuiteSparse-4.2.1.t  16%[==>                 ]   3.46M  2.85MB/s               SuiteSparse-4.2.1.t  20%[===>                ]   4.38M  3.08MB/s               SuiteSparse-4.2.1.t  25%[====>               ]   5.52M  3.38MB/s               SuiteSparse-4.2.1.t  30%[=====>              ]   6.46M  3.53MB/s               SuiteSparse-4.2.1.t  36%[======>             ]   7.77M  3.78MB/s               SuiteSparse-4.2.1.t  42%[=======>            ]   9.05M  4.01MB/s               SuiteSparse-4.2.1.t  51%[=========>          ]  11.06M  4.49MB/s               SuiteSparse-4.2.1.t  57%[==========>         ]  12.35M  4.56MB/s               SuiteSparse-4.2.1.t  61%[===========>        ]  13.27M  4.56MB/s               SuiteSparse-4.2.1.t  65%[============>       ]  14.08M  4.36MB/s    eta 2s     SuiteSparse-4.2.1.t  73%[=============>      ]  15.76M  4.73MB/s    eta 2s     SuiteSparse-4.2.1.t  78%[==============>     ]  16.97M  4.92MB/s    eta 2s     SuiteSparse-4.2.1.t  82%[===============>    ]  17.76M  4.83MB/s    eta 2s     SuiteSparse-4.2.1.t  91%[=================>  ]  19.59M  5.12MB/s    eta 0s     SuiteSparse-4.2.1.t  95%[==================> ]  20.49M  4.96MB/s    eta 0s     SuiteSparse-4.2.1.t 100%[===================>]  21.50M  5.22MB/s    in 4.7s    
+
+2026-04-17 11:18:26 (4.60 MB/s) - ‘SuiteSparse-4.2.1.tar.gz’ saved [22541409/22541409]
+
+make[3]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+ar: creating libcerbla.a
+ar: creating libsuitesparseconfig.a
+ar: creating libamd.a
+ar: creating libbtf.a
+ar: creating libcamd.a
+ar: creating libccolamd.a
+ar: creating libcolamd.a
+ar: creating libcholmod.a
+ar: creating libklu.a
+ar: creating libldl.a
+ar: creating libumfpack.a
+ar: creating libcsparse.a
+ar: creating libcxsparse.a
+ar: creating libspqr.a
+ar: creating librbio.a
+make[3]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.

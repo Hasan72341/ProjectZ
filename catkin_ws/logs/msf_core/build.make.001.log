@@ -1,0 +1,9 @@
+[ 14%] [32mBuilding CXX object CMakeFiles/similaritytransform.dir/src/similaritytransform.cc.o[0m
+[ 28%] Built target msf_core_gencfg
+[ 42%] [32mBuilding CXX object CMakeFiles/msf_core.dir/src/lib/msf_tools.cc.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/msf_core.dir/src/lib/falsecolor.cc.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/msf_core.dir/src/lib/gps_conversion.cc.o[0m
+[ 85%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libmsf_core.so[0m
+[ 85%] Built target msf_core
+[100%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libsimilaritytransform.so[0m
+[100%] Built target similaritytransform

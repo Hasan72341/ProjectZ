@@ -1,0 +1,4 @@
+[33m[1mCMake Warning[0m at /workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/CMakeLists.txt:40 (message):
+  Neon instructions not implemented for ethzasl_brisk.
+
+

@@ -1,0 +1,30 @@
+CMake Warning (dev) at CMakeLists.txt:2 (project):
+  Policy CMP0048 is not set: project() command manages VERSION variables.
+  Run "cmake --help-policy CMP0048" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  The following variable(s) would be set to empty:
+
+    CMAKE_PROJECT_VERSION
+    CMAKE_PROJECT_VERSION_MAJOR
+    CMAKE_PROJECT_VERSION_MINOR
+    CMAKE_PROJECT_VERSION_PATCH
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning at /workspaces/ros/catkin_ws/src/mav_control_rw/mav_nonlinear_mpc/cmake/FindOpenBLAS.cmake:34 (message):
+  Openblas not found.  Please try specifying Openblas_ROOT
+Call Stack (most recent call first):
+  CMakeLists.txt:9 (find_package)
+
+
+-- Openblas not found, trying to use lapacke
+CMake Error at /workspaces/ros/catkin_ws/devel/share/mav_control_interface/cmake/mav_control_interfaceConfig.cmake:175 (message):
+  Project 'mav_nonlinear_mpc' tried to find library 'mav_control_interface'.
+  The library is neither a target nor built/installed properly.  Did you
+  compile project 'mav_control_interface'? Did you find_package() it before
+  the subdirectory containing its code is included?
+Call Stack (most recent call first):
+  /workspaces/ros/catkin_ws/devel/share/catkin_simple/cmake/catkin_simple-extras.cmake:38 (find_package)
+  CMakeLists.txt:23 (catkin_simple)
+
+

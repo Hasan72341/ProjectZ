@@ -1,0 +1,4 @@
+[ 80%] Built target nlopt_src
+[ 90%] [32mBuilding CXX object CMakeFiles/nlopt_wrap.dir/src/wrap_lib.cc.o[0m
+[100%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libnlopt_wrap.so[0m
+[100%] Built target nlopt_wrap

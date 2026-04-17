@@ -1,0 +1,19 @@
+[31m[1mCMake Error[0m at /workspaces/ros/catkin_ws/devel/share/catkin_simple/cmake/catkin_simple-extras.cmake:38 (find_package):
+  By not providing "Findvoxblox_ros.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "voxblox_ros", but CMake did not find one.
+
+  Could not find a package configuration file provided by "voxblox_ros" with
+  any of the following names:
+
+    voxblox_rosConfig.cmake
+    voxblox_ros-config.cmake
+
+  Add the installation prefix of "voxblox_ros" to CMAKE_PREFIX_PATH or set
+  "voxblox_ros_DIR" to a directory containing one of the above files.  If
+  "voxblox_ros" provides a separate development package or SDK, be sure it
+  has been installed.
+[36mCall Stack (most recent call first):[0m
+  CMakeLists.txt:7 (catkin_simple)
+
+

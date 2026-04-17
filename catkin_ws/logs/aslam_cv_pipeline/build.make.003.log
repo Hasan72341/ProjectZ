@@ -1,0 +1,261 @@
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_lisp
+[35m[1mScanning dependencies of target aslam_cv_pipeline[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/aslam_cv_pipeline.dir/src/undistorter.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc.hpp:46[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/imgproc/imgproc.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_common/include/aslam/common/types.h:5[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_cameras/include/aslam/cameras/camera.h:17[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/undistorter.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/undistorter.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[ 22%] [32mBuilding CXX object CMakeFiles/aslam_cv_pipeline.dir/src/undistorter-mapped.cc.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/aslam_cv_pipeline.dir/src/visual-npipeline.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/undistorter-mapped.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/undistorter-mapped.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[ 44%] [32mBuilding CXX object CMakeFiles/aslam_cv_pipeline.dir/src/visual-pipeline-brisk.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-npipeline.h:10[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-npipeline.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-brisk.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-brisk.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[ 55%] [32mBuilding CXX object CMakeFiles/aslam_cv_pipeline.dir/src/visual-pipeline-freak.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/radial-tangential-distortion.h:85[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/cameras.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/brisk.h:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-brisk.cc:5[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/implementation/radial-tangential-distortion.h:[m[K In member function ‘[01m[Kvirtual void brisk::cameras::RadialTangentialDistortion::undistort(brisk::cameras::Point2d&) const[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/implementation/radial-tangential-distortion.h:71:13:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+   71 |     y_tmp = [01;35m[Kybar[m[K;
+      |             [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-brisk.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-brisk.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/radial-tangential-distortion.h:85[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/cameras.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/brisk.h:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-brisk.cc:5[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/implementation/radial-tangential-distortion.h:84:11:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+   84 |   point = [01;35m[Kybar[m[K;
+      |           [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-brisk.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-brisk.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/brisk.h:53[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-brisk.cc:5[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/camera-aware-feature.h:[m[K In member function ‘[01m[Kvoid brisk::CameraAwareFeature::setExtractionDirection(const Vec3d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/camera-aware-feature.h:33:35:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 3>& cv::Vec<double, 3>::operator=(const cv::Vec<double, 3>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+   33 |     _e_C=e_C*1.0/sqrt(e_C.dot(e_C)[01;35m[K)[m[K; // set normalized...
+      |                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-brisk.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-brisk.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 3>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 3][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+[ 66%] [32mBuilding CXX object CMakeFiles/aslam_cv_pipeline.dir/src/visual-pipeline-null.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-freak.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-freak.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+[ 77%] [32mBuilding CXX object CMakeFiles/aslam_cv_pipeline.dir/src/visual-pipeline.cc.o[0m
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-null.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-null.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core_c.h:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/utility.hpp:1255[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:3269[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In copy constructor ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:59:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’ writing to an object of non-trivially copyable type ‘[01m[Kstruct CvMat[m[K’; use copy-assignment or copy-initialization instead [[01;35m[K-Wclass-memaccess[m[K]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat)[01;35m[K)[m[K;}
+      |                                                           [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:423:16:[m[K [01;36m[Knote: [m[K‘[01m[Kstruct CvMat[m[K’ declared here
+  423 | typedef struct [01;36m[KCvMat[m[K
+      |                [01;36m[K^~~~~[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:[m[K In constructor ‘[01m[KCvMat::CvMat(const cv::Mat&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:530:69:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr CvMat& CvMat::operator=(const CvMat&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+  530 |     *this = cvMat(m.rows, m.dims == 1 ? 1 : m.cols, m.type(), m.data[01;35m[K)[m[K;
+      |                                                                     [01;35m[K^[m[K
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/types_c.h:461:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KCvMat[m[K’ has user-provided ‘[01m[KCvMat::CvMat(const CvMat&)[m[K’
+  461 |     [01;36m[KCvMat[m[K(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |     [01;36m[K^~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/radial-tangential-distortion.h:85[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/cameras.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/brisk.h:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-freak.cc:4[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/implementation/radial-tangential-distortion.h:[m[K In member function ‘[01m[Kvirtual void brisk::cameras::RadialTangentialDistortion::undistort(brisk::cameras::Point2d&) const[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/implementation/radial-tangential-distortion.h:71:13:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+   71 |     y_tmp = [01;35m[Kybar[m[K;
+      |             [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-freak.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-freak.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/radial-tangential-distortion.h:85[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/cameras.h:13[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/brisk.h:52[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-freak.cc:4[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/cameras/implementation/radial-tangential-distortion.h:84:11:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 2>& cv::Vec<double, 2>::operator=(const cv::Vec<double, 2>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+   84 |   point = [01;35m[Kybar[m[K;
+      |           [01;35m[K^~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-freak.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-freak.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 2>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 2][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/brisk.h:53[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-freak.cc:4[m[K:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/camera-aware-feature.h:[m[K In member function ‘[01m[Kvoid brisk::CameraAwareFeature::setExtractionDirection(const Vec3d&)[m[K’:
+[01m[K/workspaces/ros/catkin_ws/src/ethzasl_brisk/brisk/include/brisk/camera-aware-feature.h:33:35:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr cv::Vec<double, 3>& cv::Vec<double, 3>::operator=(const cv::Vec<double, 3>&)[m[K’ is deprecated [[01;35m[K-Wdeprecated-copy[m[K]
+   33 |     _e_C=e_C*1.0/sqrt(e_C.dot(e_C)[01;35m[K)[m[K; // set normalized...
+      |                                   [01;35m[K^[m[K
+In file included from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core.hpp:57[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline.h:6[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/include/aslam/pipeline/visual-pipeline-freak.h:4[m[K,
+                 from [01m[K/workspaces/ros/catkin_ws/src/aslam_cv2/aslam_cv_pipeline/src/visual-pipeline-freak.cc:1[m[K:
+[01m[K/workspaces/ros/catkin_ws/devel/include/opencv2/core/matx.hpp:1029:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcv::Vec<double, 3>[m[K’ has user-provided ‘[01m[Kcv::Vec<_Tp, cn>::Vec(const cv::Vec<_Tp, cn>&) [with _Tp = double; int cn = 3][m[K’
+ 1029 | [01;36m[KVec<_Tp, cn>[m[K::Vec(const Vec<_Tp, cn>& m)
+      | [01;36m[K^~~~~~~~~~~~[m[K
+[ 88%] [32m[1mLinking CXX shared library /workspaces/ros/catkin_ws/devel/lib/libaslam_cv_pipeline.so[0m
+[100%] Built target aslam_cv_pipeline
